@@ -1,0 +1,26 @@
+# Build outputs & dependencies
+dist/
+node_modules/
+.astro/
+.vite/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Generated local-only print/slide QR exports (regenerated via `npm run generate:assets`)
+exports/
+
+# Local workspace notes & private configuration
+AGENTS.md
+docs/local/
+.agent/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/*
+!.vscode/extensions.json

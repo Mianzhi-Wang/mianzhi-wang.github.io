@@ -1,0 +1,38 @@
+title: "From microscopic movements to forest-scale insights: the Nordic Dendrometer Meeting and the emergence of the Global Dendrometer Network"
+authors:
+  - "Danielle Creek"
+  - "C. A. Hackmann"
+  - "Tommaso Jucker"
+  - "Mukund Palat Rao"
+  - "Yann Salmon"
+  - "Mianzhi Wang"
+  - "et al."
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Tree Physiology, 46(7), tpag082"
+  zh: "Tree Physiology（第 46 卷第 7 期，tpag082）"
+year: 2026
+month: 7
+type: "journal"
+selected: true
+summary:
+  en: "Community synthesis from the Nordic Dendrometer Meeting outlining best practices, cross-scale integration, and the collaborative launch of the Global Dendrometer Network."
+  zh: "总结北欧树干径向生长监测会议的跨尺度共识，系统探讨径向生长仪监测标准并推动全球树干径向生长监测网络（Global Dendrometer Network）的建立。"
+tags:
+  - "Dendrometers"
+  - "Global Dendrometer Network"
+  - "Forest Ecology"
+links:
+  doi: "https://doi.org/10.1093/treephys/tpag082"
+bibtex: |
+  @article{creek2026microscopic,
+    title = {From microscopic movements to forest-scale insights: the Nordic Dendrometer Meeting and the emergence of the Global Dendrometer Network},
+    author = {Creek, Danielle and Hackmann, C. A. and Jucker, Tommaso and Rao, Mukund Palat and Salmon, Yann and Wang, Mianzhi and others},
+    journal = {Tree Physiology},
+    volume = {46},
+    number = {7},
+    pages = {tpag082},
+    year = {2026},
+    doi = {10.1093/treephys/tpag082}
+  }
+draft: false

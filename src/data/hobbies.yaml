@@ -1,0 +1,44 @@
+# ==============================================================================
+# Personal Interests & Everyday Life (`/beyond/`)
+# ==============================================================================
+
+intro:
+  en: "Outside of forest sensors, sap flow scripts, and manuscripts, here are a few small things that keep life grounded and curious."
+  zh: "离开林间传感器、液流代码和论文之外，一些让我保持好奇心和松弛感的小事。"
+
+items:
+  - id: "swimming"
+    icon: "waves"
+    title:
+      en: "Swimming (Former Landlubber)"
+      zh: "游泳（告别多年的旱鸭子）"
+    description:
+      en: "On weekdays I study how trees move water from roots to canopy; on weekends I am still figuring out how to keep myself afloat in the swimming pool, and unexpectedly fell in love with it after finally learning to swim."
+      zh: "工作日研究树木如何把水从根部运到树冠，周末则在泳池里认真研究如何让自己浮在水面上。最近终于结束了多年的旱鸭子生活，并且一发不可收拾地爱上了游泳。"
+    tags:
+      en: ["Pool Laps", "Water Relations"]
+      zh: ["游泳进阶", "另一种水分关系"]
+
+  - id: "travel"
+    icon: "compass"
+    title:
+      en: "Traveling & Wandering"
+      zh: "旅行与看世界"
+    description:
+      en: "Always excited to explore unfamiliar landscapes, coastlines, and cities, whether wandering between Nordic forests and fjords or turning conference trips from Germany to South Africa and California into quiet detours."
+      zh: "热爱去陌生城市和自然风光里漫游，从北欧森林与峡湾，到借着国际学术会议顺路走过的德国、南非与加州，每次出发都让人充满新鲜感。"
+    tags:
+      en: ["Road Trips", "Nordic Seasons", "Conference Detours"]
+      zh: ["旅途漫游", "北欧四季", "会议顺路探索"]
+
+  - id: "photo-video"
+    icon: "camera"
+    title:
+      en: "Casual Photo & Video"
+      zh: "随手拍照与录视频"
+    description:
+      en: "Far from professional, and happily so. I enjoy capturing everyday light, quiet field-site mornings, and short video snippets from travels purely for the joy of remembering how a place felt."
+      zh: "完全不专业，但乐在其中。喜欢随手记录日常光线、野外样地的清晨和旅途中的短片段，只为留住某个瞬间的真实感受。"
+    tags:
+      en: ["Everyday Frames", "Short Clips", "Amateur Joy"]
+      zh: ["日常切片", "旅途短片", "业余快乐"]

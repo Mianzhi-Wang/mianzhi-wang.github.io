@@ -1,0 +1,82 @@
+---
+import PublicationCard from '@components/PublicationCard.astro';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { UI_STRINGS, type Locale } from '@utils/i18n';
+import { getPublishedPublications } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = UI_STRINGS[locale];
+const publications = await getPublishedPublications();
+const availableTypes = Array.from(new Set(publications.map((p) => p.data.type)));
+---
+
+<BaseLayout locale={locale} route="research" pageTitle={ui.nav.research}>
+  <header class="pb-6 border-b editorial-rule">
+    <h1 class="font-editorial text-3xl sm:text-4xl font-semibold text-[var(--text)]">
+      {ui.sections.allPublications}
+    </h1>
+    <p class="mt-2 text-sm sm:text-base text-[var(--text-muted)]">
+      {locale === 'zh'
+        ? '代表性期刊论文与开源科研工具；完整实时引用列表可查阅 Google Scholar，学术会议与报告详见「演讲与动态」。'
+        : 'Peer-reviewed journal articles and open-source scientific software. See Google Scholar for a live complete record, and Talks & News for conference presentations.'}
+    </p>
+
+    <!-- Client-side Type Filter -->
+    {availableTypes.length > 1 && (
+      <div class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filter publications by type">
+        <button
+          type="button"
+          data-filter-type="all"
+          class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)] cursor-pointer transition-colors"
+        >
+          {ui.filters.all} ({publications.length})
+        </button>
+        {availableTypes.map((type) => (
+          <button
+            type="button"
+            data-filter-type={type}
+            class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-[var(--border-strong)] text-[var(--text-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer transition-colors"
+          >
+            {ui.filters[type]} ({publications.filter((p) => p.data.type === type).length})
+          </button>
+        ))}
+      </div>
+    )}
+  </header>
+
+  <div class="mt-6 space-y-4" id="publications-list">
+    {publications.map((entry) => (
+      <PublicationCard entry={entry} locale={locale} />
+    ))}
+  </div>
+
+  <script is:inline>
+    (() => {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('#publications-list [data-pub-type]');
+      if (!buttons.length || !cards.length) return;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-filter-type') || 'all';
+          buttons.forEach((other) => {
+            const active = other === btn;
+            other.classList.toggle('border-[var(--accent)]', active);
+            other.classList.toggle('bg-[var(--accent-soft)]', active);
+            other.classList.toggle('text-[var(--accent)]', active);
+            other.classList.toggle('border-[var(--border-strong)]', !active);
+            other.classList.toggle('text-[var(--text-muted)]', !active);
+          });
+          cards.forEach((card) => {
+            const match = target === 'all' || card.getAttribute('data-pub-type') === target;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

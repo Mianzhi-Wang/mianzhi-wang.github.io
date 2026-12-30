@@ -1,0 +1,33 @@
+title: "Genetic diversity and adaptive evolutionary history of Sapindus in China: insights from whole-genome resequencing of 100 representative individuals"
+authors:
+  - "Jiming Liu"
+  - "Guochun Zhao"
+  - "Yulin Zheng"
+  - "Yuanyuan Xu"
+  - "Mianzhi Wang"
+  - "et al."
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Plant Biotechnology Journal"
+  zh: "Plant Biotechnology Journal"
+year: 2025
+month: 6
+type: "journal"
+selected: false
+summary:
+  en: "Whole-genome resequencing of 100 representative Sapindus individuals across China revealing population structure, adaptive evolutionary history, and genomic loci underlying key fruit and seed traits."
+  zh: "基于中国 100 份代表性无患子属个体的全基因组重测序数据，揭示群体遗传结构、适应性进化历史及关键果实与种子性状的基因组位点。"
+tags:
+  - "Sapindus"
+  - "Population Genomics"
+links:
+  doi: "https://doi.org/10.1111/pbi.70058"
+bibtex: |
+  @article{liu2025genetic,
+    title = {Genetic diversity and adaptive evolutionary history of Sapindus in China: insights from whole-genome resequencing of 100 representative individuals},
+    author = {Liu, Jiming and Zhao, Guochun and Zheng, Yulin and Xu, Yuanyuan and Wang, Mianzhi and others},
+    journal = {Plant Biotechnology Journal},
+    year = {2025},
+    doi = {10.1111/pbi.70058}
+  }
+draft: false

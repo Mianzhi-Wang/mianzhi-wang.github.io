@@ -1,0 +1,26 @@
+title: "denfluxR (R): Standalone R implementation of the DenFlux TDP baselining framework"
+authors:
+  - "Mianzhi Wang"
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Open-Source R Package (GitHub · Submitted to CRAN · Companion to DenFlux)"
+  zh: "开源 R 语言工具包（GitHub · CRAN 审核中 · 与 DenFlux 配套）"
+year: 2026
+month: 11
+type: "project"
+selected: false
+status:
+  en: "R · Submitted to CRAN"
+  zh: "R 语言 · CRAN 审核中"
+summary:
+  en: "denfluxR is the standalone R implementation of the DenFlux process-based computational framework (companion to the DenFlux Python package on PyPI) to dynamically reconstruct the corrected zero-flow baseline for Granier thermal dissipation probes (TDP)."
+  zh: "denfluxR 是 DenFlux 基于物理过程计算框架的独立 R 语言实现（与 PyPI 上的 DenFlux Python 包配套），用于动态重构 Granier 热扩散探针（TDP）的校正零流量基线。"
+tags:
+  - "R"
+  - "Sap Flow"
+  - "TDP Baselining"
+  - "CRAN"
+links:
+  code: "https://github.com/Mianzhi-Wang/denfluxR"
+bibtex: ""
+draft: false

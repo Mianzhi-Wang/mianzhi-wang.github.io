@@ -1,0 +1,16 @@
+---
+import DigitalCard from '@components/DigitalCard.astro';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { UI_STRINGS, type Locale } from '@utils/i18n';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = UI_STRINGS[locale];
+---
+
+<BaseLayout locale={locale} route="card" pageTitle={ui.nav.card} hideChrome>
+  <DigitalCard locale={locale} />
+</BaseLayout>

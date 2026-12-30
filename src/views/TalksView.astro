@@ -1,0 +1,83 @@
+---
+import Icon from '@components/Icon.astro';
+import TalkItem from '@components/TalkItem.astro';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { UI_STRINGS, type Locale } from '@utils/i18n';
+import { getTalks } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = UI_STRINGS[locale];
+const talks = getTalks();
+---
+
+<BaseLayout locale={locale} route="talks" pageTitle={ui.nav.talks}>
+  <header class="pb-6 border-b editorial-rule">
+    <h1 class="font-editorial text-3xl sm:text-4xl font-semibold text-[var(--text)]">
+      {ui.sections.talksAndNews}
+    </h1>
+    <p class="mt-2 text-sm sm:text-base text-[var(--text-muted)]">
+      {locale === 'zh'
+        ? '国际会议报告、学术海报展示、荣誉资助与阶段性科研动态。'
+        : 'Conference presentations, poster sessions, research grants, and academic milestones.'}
+    </p>
+  </header>
+
+  <ul class="mt-6 divide-y editorial-rule">
+    {talks.map((item) => (
+      <TalkItem item={item} locale={locale} />
+    ))}
+  </ul>
+
+  <dialog
+    id="talks-lightbox"
+    class="lightbox-dialog m-auto max-w-4xl w-[94vw] rounded-2xl bg-[var(--bg-elevated)] text-[var(--text)] border border-[var(--border)] p-0 shadow-2xl overflow-hidden"
+  >
+    <div class="relative">
+      <button
+        type="button"
+        id="talks-lightbox-close"
+        class="absolute top-3 right-3 z-10 inline-flex items-center justify-center w-9 h-9 rounded-full bg-black/55 text-white hover:bg-black/75 transition-colors cursor-pointer"
+        aria-label={ui.actions.close}
+      >
+        <Icon name="close" class="w-4 h-4" />
+      </button>
+      <img id="talks-lightbox-img" src="" alt="" class="w-full max-h-[72vh] object-contain bg-black/90" />
+      <div class="p-4 sm:p-5">
+        <p id="talks-lightbox-caption" class="text-sm sm:text-base text-[var(--text)]"></p>
+        <p id="talks-lightbox-meta" class="mt-1 text-xs font-code text-[var(--text-faint)]"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script is:inline>
+    (() => {
+      const dialog = document.getElementById('talks-lightbox');
+      const closeBtn = document.getElementById('talks-lightbox-close');
+      const imgEl = document.getElementById('talks-lightbox-img');
+      const captionEl = document.getElementById('talks-lightbox-caption');
+      const metaEl = document.getElementById('talks-lightbox-meta');
+      if (!(dialog instanceof HTMLDialogElement)) return;
+
+      document.querySelectorAll('[data-talk-lightbox-open]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (imgEl instanceof HTMLImageElement) {
+            imgEl.src = btn.getAttribute('data-src') || '';
+            imgEl.alt = btn.getAttribute('data-alt') || '';
+          }
+          if (captionEl) captionEl.textContent = btn.getAttribute('data-caption') || '';
+          if (metaEl) metaEl.textContent = btn.getAttribute('data-meta') || '';
+          dialog.showModal();
+        });
+      });
+
+      closeBtn?.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (e) => {
+        if (e.target === dialog) dialog.close();
+      });
+    })();
+  </script>
+</BaseLayout>

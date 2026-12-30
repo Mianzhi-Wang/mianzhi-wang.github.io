@@ -1,0 +1,114 @@
+---
+import Icon from '@components/Icon.astro';
+import {
+  localePath,
+  switchLocalePath,
+  tText,
+  UI_STRINGS,
+  withBase,
+  type Locale,
+} from '@utils/i18n';
+import { getCanonicalQrUrl, getSiteConfig } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const site = getSiteConfig();
+const ui = UI_STRINGS[locale];
+const qrUrl = getCanonicalQrUrl(site);
+const displayHost = qrUrl.replace(/^https?:\/\//, '').replace(/\/$/, '');
+---
+
+<section class="w-full max-w-sm mx-auto">
+  <!-- Top compact utility controls -->
+  <div class="flex items-center justify-between mb-3 px-1">
+    <span class="text-xs font-medium tracking-wide uppercase text-[var(--text-faint)]">
+      {ui.sections.cardHeading}
+    </span>
+    <div class="flex items-center gap-2">
+      <a
+        href={switchLocalePath('card', locale)}
+        class="inline-flex items-center justify-center h-8 px-2.5 rounded-full border border-[var(--border)] text-xs font-medium text-[var(--text-muted)] hover:text-[var(--accent)] hover:border-[var(--accent)] transition-colors"
+      >
+        {ui.actions.switchLanguage}
+      </a>
+      <button
+        type="button"
+        data-theme-toggle
+        class="inline-flex items-center justify-center w-8 h-8 rounded-full border border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--accent)] hover:border-[var(--accent)] transition-colors cursor-pointer"
+        aria-label={ui.actions.toggleTheme}
+      >
+        <span class="theme-icon-sun hidden"><Icon name="sun" class="w-3.5 h-3.5" /></span>
+        <span class="theme-icon-moon"><Icon name="moon" class="w-3.5 h-3.5" /></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Centered single-screen academic business card -->
+  <div class="surface-card rounded-3xl p-6 text-center shadow-[var(--shadow-md)]">
+    <img
+      src={withBase(site.profile.avatar)}
+      alt={tText(site.profile.avatarAlt, locale)}
+      width="72"
+      height="72"
+      class="w-18 h-18 rounded-2xl mx-auto object-cover object-[50%_32%] border border-[var(--border)] bg-[var(--bg-subtle)]"
+    />
+
+    <h1 class="mt-3.5 font-editorial text-2xl font-semibold text-[var(--text)]">
+      {tText(site.profile.name, locale)}
+    </h1>
+    {locale === 'en' && site.profile.pronunciation && (
+      <p class="mt-0.5 font-code text-[11px] text-[var(--text-faint)]">
+        Pronounced: {site.profile.pronunciation}
+      </p>
+    )}
+    <p class="mt-1 text-xs sm:text-sm text-[var(--text-muted)]">
+      {tText(site.profile.role, locale)} · {tText(site.profile.institution, locale)}
+    </p>
+
+    <!-- High-contrast QR block (always light backing so scanners lock on immediately in dark mode too) -->
+    <div class="mt-5 mx-auto w-56 h-56 p-3 rounded-2xl bg-white border border-stone-200 shadow-xs flex items-center justify-center">
+      <img
+        src={withBase('/qr/site-qr.svg')}
+        alt={`QR code linking to ${qrUrl}`}
+        width="200"
+        height="200"
+        class="w-full h-full object-contain"
+      />
+    </div>
+
+    <p class="mt-3 font-code text-xs text-[var(--text-faint)] break-all">
+      {displayHost}
+    </p>
+    <p class="mt-1.5 text-xs text-[var(--text-muted)] leading-relaxed">
+      {ui.sections.cardHint}
+    </p>
+
+    <div class="mt-5 grid grid-cols-2 gap-2.5">
+      <button
+        type="button"
+        class="btn-primary text-xs sm:text-sm py-2.5 cursor-pointer"
+        data-copy-text={site.contact.email}
+        data-copy-feedback={ui.actions.emailCopied}
+      >
+        <Icon name="mail" class="w-4 h-4" />
+        <span>{ui.actions.copyEmail}</span>
+      </button>
+
+      <a href={withBase('/contact.vcf')} download class="btn-secondary text-xs sm:text-sm py-2.5">
+        <Icon name="contact" class="w-4 h-4" />
+        <span>{ui.actions.saveContact}</span>
+      </a>
+    </div>
+
+    <a
+      href={localePath('', locale)}
+      class="mt-4 inline-flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--accent)] hover:underline"
+    >
+      <span>{ui.actions.enterWebsite}</span>
+      <Icon name="arrow-right" class="w-3.5 h-3.5" />
+    </a>
+  </div>
+</section>

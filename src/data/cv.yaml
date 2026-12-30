@@ -1,0 +1,182 @@
+# ==============================================================================
+# Structured Curriculum Vitae (Web Summary + Downloadable PDF Link)
+# ==============================================================================
+
+pdfPath: "/files/CV.pdf"
+lastUpdated: "2026-12-30"
+
+education:
+  - period:
+      en: "2023 - Present (Exp. 2027)"
+      zh: "2023 - 至今（预计 2027）"
+    title:
+      en: "Ph.D. in Forest Sciences"
+      zh: "森林科学 博士在读"
+    organization:
+      en: "University of Helsinki · Faculty of Agriculture and Forestry"
+      zh: "赫尔辛基大学 · 农林学院森林科学系"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    details:
+      en:
+        - "Doctoral Programme in Multidisciplinary Research in Renewable Natural Resources (RENEW)."
+        - "Ecosystem Processes Group; Supervisor: Prof. Teemu Hölttä."
+      zh:
+        - "可再生自然资源多学科研究博士项目（RENEW）。"
+        - "生态系统过程课题组（Ecosystem Processes Group）；导师：Teemu Hölttä 教授。"
+
+  - period:
+      en: "2020 - 2023"
+      zh: "2020 - 2023"
+    title:
+      en: "Master of Agriculture"
+      zh: "农学硕士"
+    organization:
+      en: "Beijing Forestry University"
+      zh: "北京林业大学"
+    location:
+      en: "Beijing, China"
+      zh: "中国 · 北京"
+    details:
+      en:
+        - "Focus: Tree pruning strategies, seed phenotypic variation, genetic diversity, and germplasm characterization of Sapindus species."
+      zh:
+        - "研究聚焦：树木修剪策略、无患子属种子表型变异、遗传多样性与种质资源评价。"
+
+  - period:
+      en: "2016 - 2020"
+      zh: "2016 - 2020"
+    title:
+      en: "Bachelor of Agriculture"
+      zh: "农学学士"
+    organization:
+      en: "Sichuan Agricultural University"
+      zh: "四川农业大学"
+    location:
+      en: "Sichuan, China"
+      zh: "中国 · 四川"
+
+experience:
+  - period:
+      en: "Sep 2023 - Present"
+      zh: "2023年9月 - 至今"
+    title:
+      en: "Doctoral Researcher"
+      zh: "博士研究生（Doctoral Researcher）"
+    organization:
+      en: "Department of Forest Sciences, University of Helsinki"
+      zh: "赫尔辛基大学森林科学系"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    details:
+      en:
+        - "Investigating tree water relations, nocturnal sap flux partitioning, and stem radial dynamics in forest trees using field sensor data and computational modeling."
+        - "Developing open-source Python and R packages (DenFlux and denfluxR) for process-based reconstruction of zero-flow baselines in Granier thermal dissipation probes (TDP)."
+      zh:
+        - "结合野外传感器监测与计算建模，研究森林树木水分关系、夜间液流拆分及树干径向生长动态。"
+        - "开发开源 Python 与 R 工具包（DenFlux 与 denfluxR），用于基于物理过程动态重构热扩散探针（TDP）的零流量基线。"
+
+  - period:
+      en: "Nov 2026"
+      zh: "2026年11月"
+    title:
+      en: "Guest Teaching Assistant, Tree Ecophysiology"
+      zh: "专题课程助教：《树木生态生理学》（Tree Ecophysiology）"
+    organization:
+      en: "Department of Forest Sciences, University of Helsinki"
+      zh: "赫尔辛基大学森林科学系"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    details:
+      en:
+        - "Co-led a guest session introducing sap flow and dendrometer measurements and guiding data interpretation."
+      zh:
+        - "协助讲授专题课节，负责树干液流与径向生长仪监测原理介绍及数据解读。"
+
+awards:
+  - year: "2025"
+    title:
+      en: "Most Innovative Presentation Award (awarded a set of dendrometer sensors)"
+      zh: "最具创新报告奖（获赠一套树干径向生长监测设备）"
+    issuer:
+      en: "Nordic Dendrometer Meeting, NMBU, Ås, Norway"
+      zh: "北欧树干径向生长监测会议（挪威奥斯）"
+
+  - year: "2023 - 2027"
+    title:
+      en: "China Scholarship Council (CSC) Doctoral Fellowship"
+      zh: "国家留学基金委（CSC）博士全额奖学金"
+    issuer:
+      en: "Four-year full doctoral scholarship, China Scholarship Council"
+      zh: "中国国家留学基金管理委员会（四年期全额资助）"
+
+service:
+  - period:
+      en: "2026"
+      zh: "2026"
+    role:
+      en: "Peer Reviewer"
+      zh: "期刊审稿人"
+    venue:
+      en: "Journal of Experimental Botany"
+      zh: "Journal of Experimental Botany"
+
+  - period:
+      en: "2025"
+      zh: "2025"
+    role:
+      en: "Organizing Committee Member"
+      zh: "会议组织委员会成员"
+    venue:
+      en: "ACCC-FASN Science Conference 2025, Finland"
+      zh: "ACCC-FASN 2025 科学大会（芬兰）"
+
+patents:
+  - year: "2026"
+    number: "CN114600701A"
+    title:
+      en: "Soapberry fruit growth and development nursing method"
+      zh: "一种无患子果实生长发育养护方法"
+    authors: "Jia, L., Wang, M., Liu, J., et al."
+
+  - year: "2021"
+    number: "CN112831588A"
+    title:
+      en: "Molecular markers and applications for identification of Sapindus mukorossi and Sapindus delavayi germplasm"
+      zh: "用于鉴定无患子与川滇无患子种质的分子标记及其应用"
+    authors: "Jia, L., Liu, J., Zheng, Y., Xu, Y., Wang, M., et al."
+
+  - year: "2021"
+    number: "CN112831587A"
+    title:
+      en: "Molecular markers and applications for identification of Sapindus mukorossi and Sapindus rarak germplasm"
+      zh: "用于鉴定无患子与毛瓣无患子种质的分子标记及其应用"
+    authors: "Chen, Z., Liu, J., Xu, Y., Zheng, Y., Wang, M., et al."
+
+skills:
+  - category:
+      en: "Programming & Open-Source Software"
+      zh: "编程与开源软件"
+    items:
+      en:
+        - "Python (NumPy, pandas, scikit-learn, statsmodels, matplotlib, seaborn)"
+        - "R (statistical computing and package development)"
+        - "Open-source scientific software packaging (PyPI, CRAN)"
+      zh:
+        - "Python（NumPy / pandas / scikit-learn / statsmodels / matplotlib / seaborn）"
+        - "R 语言（统计计算与 R 包开发）"
+        - "开源科研软件包发布与维护（PyPI / CRAN）"
+
+  - category:
+      en: "Languages"
+      zh: "语言能力"
+    items:
+      en:
+        - "Chinese (Native)"
+        - "English (Fluent)"
+      zh:
+        - "中文（母语）"
+        - "英语（流利工作语言）"

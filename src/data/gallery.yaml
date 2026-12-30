@@ -1,0 +1,450 @@
+# ==============================================================================
+# A Few Frames (`/beyond/`): Random Showcase, Year & Offline Footprint Map
+# ==============================================================================
+# All published images under `public/images/gallery/` are EXIF/GPS-stripped and
+# compressed. `coords` stores coarse city/province coordinates only.
+# Only `_live` photos include a compressed muted `.mp4` played on lightbox open.
+# ==============================================================================
+
+intro:
+  en: "A small, work-free shelf of light, seasons, and places along the way. Six frames surface at random each time you visit, or browse freely by map and year."
+  zh: "一处与工作无关的光影角落，收藏沿途的四季与远方。每次打开都会随机翻出六帧，也可以按地图或年份慢慢浏览。"
+
+photos:
+  - id: "2026-12-california-redwoods"
+    image: "/images/gallery/2026-12-california-redwoods.jpg"
+    alt:
+      en: "Looking straight up through tall coastal redwoods toward a patch of blue sky"
+      zh: "仰望加州高耸的海岸红杉与林冠天窗"
+    caption:
+      en: "Coast redwoods stitching a quiet pocket of sky above the forest floor."
+      zh: "仰望海岸红杉，笔直的树冠在头顶留出一小片安静的蓝天。"
+    location:
+      en: "San Francisco, USA"
+      zh: "美国 · 旧金山"
+    date: "2026-12"
+    coords: [37.77, -122.42]
+
+  - id: "2026-12-santa-monica-volleyball"
+    image: "/images/gallery/2026-12-santa-monica-volleyball.jpg"
+    video: "/images/gallery/2026-12-santa-monica-volleyball.mp4"
+    alt:
+      en: "Beach volleyball silhouettes jumping at sunset on Santa Monica Beach"
+      zh: "落日余晖下的圣莫尼卡海滩排球剪影"
+    caption:
+      en: "Mid-air silhouettes and kicked-up gold sand at dusk in Santa Monica."
+      zh: "黄昏海风里腾空跃起的剪影，与脚下被夕阳镀金的细沙。"
+    location:
+      en: "Los Angeles, USA"
+      zh: "美国 · 洛杉矶"
+    date: "2026-12"
+    coords: [34.01, -118.49]
+
+  - id: "2026-11-cape-agulhas"
+    image: "/images/gallery/2026-11-cape-agulhas.jpg"
+    video: "/images/gallery/2026-11-cape-agulhas.mp4"
+    alt:
+      en: "Smiling beside the stone relief map of Africa at Cape Agulhas"
+      zh: "在非洲大陆最南点厄加勒斯角浮雕地图旁留影"
+    caption:
+      en: "Standing where the Atlantic and Indian oceans meet at the tip of Africa."
+      zh: "站在非洲大陆最南端，迎着两大洋交汇处的旷野海风。"
+    location:
+      en: "Western Cape, South Africa"
+      zh: "南非 · 西开普"
+    date: "2026-11"
+    coords: [-34.50, 20.02]
+
+  - id: "2026-11-south-africa-landscape"
+    image: "/images/gallery/2026-11-south-africa-landscape.jpg"
+    alt:
+      en: "Red stop sign at a quiet sunlit country road against golden Western Cape hills"
+      zh: "南非西开普金色山坡前的红色停车路牌"
+    caption:
+      en: "A lone red stop sign pausing time beneath the dry southern hills."
+      zh: "金色旷野与碎石路尽头，一枚鲜红的路牌替时间按下了暂停键。"
+    location:
+      en: "Western Cape, South Africa"
+      zh: "南非 · 西开普"
+    date: "2026-11"
+    coords: [-34.50, 20.02]
+
+  - id: "2026-10-suomenlinna-sunset"
+    image: "/images/gallery/2026-10-suomenlinna-sunset.jpg"
+    video: "/images/gallery/2026-10-suomenlinna-sunset.mp4"
+    alt:
+      en: "Two silhouettes sitting on coastal rocks watching sunlight shimmer over the Baltic Sea"
+      zh: "芬兰堡礁石上并肩看波光粼粼落日海面的剪影"
+    caption:
+      en: "Two quiet silhouettes facing a sea of scattered silver at Suomenlinna."
+      zh: "礁石上并肩而坐的背影，眼前是一整片碎银般晃动的落日海面。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-10"
+    coords: [60.17, 24.94]
+
+  - id: "2026-09-helsinki-autumn-field"
+    image: "/images/gallery/2026-09-helsinki-autumn-field.jpg"
+    alt:
+      en: "A grazing cow on green pasture beside a red Nordic wooden barn under bright clouds"
+      zh: "白云与红木谷仓映衬下在绿草地吃草的奶牛"
+    caption:
+      en: "Red barn, slow clouds, and a quiet afternoon across the meadow."
+      zh: "红木谷仓、低垂的积云，与草场里不紧不慢的初秋午后。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-09"
+    coords: [60.17, 24.94]
+
+  - id: "2026-08-sichuan-rainbow"
+    image: "/images/gallery/2026-08-sichuan-rainbow.jpg"
+    alt:
+      en: "A rainbow arcing across a soft pink evening sky above dark summer trees"
+      zh: "粉色晚霞天幕下跃出绿树丛的夏末彩虹"
+    caption:
+      en: "An unexpected ribbon of rainbow rising through a blush-pink summer dusk."
+      zh: "夏雨初歇的粉橘色黄昏，一道彩虹毫无预兆地跃出树梢。"
+    location:
+      en: "Sichuan, China"
+      zh: "中国 · 四川"
+    date: "2026-08"
+    coords: [30.66, 104.07]
+
+  - id: "2026-07-sichuan-old-house-light"
+    image: "/images/gallery/2026-07-sichuan-old-house-light.jpg"
+    alt:
+      en: "Warm golden sunset light spilling across potted plants and weathered walls of an old building"
+      zh: "夕阳暖光斜照进老旧居民楼走廊与盆栽"
+    caption:
+      en: "Amber evening sun slipping gently over potted greens and weathered walls."
+      zh: "傍晚的橘色斜阳漫过老墙与绿植，替寻常楼道添了一层温柔滤镜。"
+    location:
+      en: "Sichuan, China"
+      zh: "中国 · 四川"
+    date: "2026-07"
+    coords: [30.66, 104.07]
+
+  - id: "2026-05-helsinki-sunlit-trees"
+    image: "/images/gallery/2026-05-helsinki-sunlit-trees.jpg"
+    video: "/images/gallery/2026-05-helsinki-sunlit-trees.mp4"
+    alt:
+      en: "Low late-evening Nordic sunlight glowing through translucent green tree leaves"
+      zh: "北欧九点钟的斜阳穿透嫩绿树冠化作一片流动碎金"
+    caption:
+      en: "Nine-o'clock Nordic sun turning every fresh leaf into glowing gold."
+      zh: "北欧晚九点的斜阳低低穿过叶隙，把整树新绿照成了透亮的金。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-05"
+    coords: [60.17, 24.94]
+
+  - id: "2026-05-helsinki-early-summer-forest"
+    image: "/images/gallery/2026-05-helsinki-early-summer-forest.jpg"
+    alt:
+      en: "Early summer sunlight starbursting through dark spruce trunks onto a mossy trail"
+      zh: "初夏林间穿破云杉林隙洒落小径的斑驳日光"
+    caption:
+      en: "Sunlight threading through tall spruces onto a mossy early-summer path."
+      zh: "初夏的光穿过深绿林隙，在铺满树根与青苔的小径上碎成星点。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-05"
+    coords: [60.17, 24.94]
+
+  - id: "2026-04-southern-italy-coast"
+    image: "/images/gallery/2026-04-southern-italy-coast.jpg"
+    alt:
+      en: "A winding cliffside road descending between rock walls toward the Tyrrhenian Sea in southern Italy"
+      zh: "意大利南部悬崖夹道间蜿蜒通向大海的石板坡路"
+    caption:
+      en: "Cobblestones, cliff walls, and a coastal road spilling straight into the sea."
+      zh: "岩壁夹道间的石板坡路，载着红白小巴一路滑向蔚蓝海面。"
+    location:
+      en: "Southern Italy"
+      zh: "意大利南部"
+    date: "2026-04"
+    coords: [40.68, 14.18]
+
+  - id: "2026-04-southern-italy-sea-2"
+    image: "/images/gallery/2026-04-southern-italy-sea-2.jpg"
+    alt:
+      en: "Prickly pear cactus and a solitary gull perched on an ancient stone wall overlooking the blue sea"
+      zh: "仙人掌与古城墙上的海鸥遥望地中海湛蓝波光"
+    caption:
+      en: "Cactus, old stone, and a solitary gull keeping watch over the deep blue."
+      zh: "仙人掌、旧石墙，与一只独自守望整片地中海的海鸥。"
+    location:
+      en: "Southern Italy"
+      zh: "意大利南部"
+    date: "2026-04"
+    coords: [40.68, 14.18]
+
+  - id: "2026-04-southern-italy-sea-1"
+    image: "/images/gallery/2026-04-southern-italy-sea-1.jpg"
+    alt:
+      en: "A white ferry carving a wake across the Mediterranean framed by coastal reeds"
+      zh: "摇曳芦苇框住驶过南意湛蓝海面的白色渡轮"
+    caption:
+      en: "Through swaying reeds, a ferry draws a white ribbon across cobalt water."
+      zh: "透过风中轻晃的芦苇，一艘白船在深蓝海面上划开雪白尾迹。"
+    location:
+      en: "Southern Italy"
+      zh: "意大利南部"
+    date: "2026-04"
+    coords: [40.68, 14.18]
+
+  - id: "2026-02-helsinki-rime-frost"
+    image: "/images/gallery/2026-02-helsinki-rime-frost.jpg"
+    alt:
+      en: "Delicate white rime frost coating fine winter twigs against pale morning light"
+      zh: "严冬清晨挂满细腻白色雾凇的树枝"
+    caption:
+      en: "Subzero air dressed every twig in quiet, crystalline lace."
+      zh: "凛冽晨风里，每一根细枝都悄悄披上了晶莹的白色雾凇。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-02"
+    coords: [60.17, 24.94]
+
+  - id: "2026-02-helsinki-sunlit-snow"
+    image: "/images/gallery/2026-02-helsinki-sunlit-snow.jpg"
+    alt:
+      en: "Close-up of fresh snow crystals sparkling under low winter sunlight"
+      zh: "低角度冬日暖阳下如碎钻闪烁的新雪结晶"
+    caption:
+      en: "Fresh powder catching the low February sun like a field of tiny stars."
+      zh: "俯身看二月的低角度暖阳，把每一片新雪都点亮成微小的星芒。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2026-02"
+    coords: [60.17, 24.94]
+
+  - id: "2025-10-barcelona-sagrada-familia"
+    image: "/images/gallery/2025-10-barcelona-sagrada-familia.jpg"
+    alt:
+      en: "Amber, crimson, and green stained-glass light pouring across columns inside Sagrada Familia"
+      zh: "巴塞罗那圣家堂内倾泻而下的琥珀与翠绿彩窗光影"
+    caption:
+      en: "Stained glass pouring liquid amber and emerald through a forest of stone."
+      zh: "彩窗倾泻出琥珀与翠绿的光河，整座圣家堂仿佛一片会呼吸的石林。"
+    location:
+      en: "Barcelona, Spain"
+      zh: "西班牙 · 巴塞罗那"
+    date: "2025-10"
+    coords: [41.39, 2.17]
+
+  - id: "2025-09-helsinki-deer-field"
+    image: "/images/gallery/2025-09-helsinki-deer-field.jpg"
+    alt:
+      en: "Five wild roe deer grazing across an open field with golden evening sun on distant trees"
+      zh: "暮色金光照亮远树时在田野悠闲觅食的几只野生小鹿"
+    caption:
+      en: "Quiet neighbors wandering the evening field as sunset gilded the treeline."
+      zh: "落日把远处的树林染成金黄，田野里迎来几位安静觅食的小鹿邻居。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2025-09"
+    coords: [60.17, 24.94]
+
+  - id: "2025-06-helsinki-greenhouse-flowers"
+    image: "/images/gallery/2025-06-helsinki-greenhouse-flowers.jpg"
+    alt:
+      en: "Pink, golden, and coral blossoms blooming beside a sunlit glass greenhouse"
+      zh: "六月晴空下玻璃温室旁灿烂盛放的粉黄花丛"
+    caption:
+      en: "Early June color spilling over beside the sunlit glasshouse."
+      zh: "六月晴空之下，粉红与明黄的花簇在玻璃温室旁肆意盛开。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2025-06"
+    coords: [60.17, 24.94]
+
+  - id: "2025-06-helsinki-lucky-bamboo"
+    image: "/images/gallery/2025-06-helsinki-lucky-bamboo.jpg"
+    alt:
+      en: "A curving stalk of lucky bamboo in a clear glass bottle casting soft shadows on a warm wall"
+      zh: "暖光下在墙面投出柔和影子的玻璃瓶富贵竹"
+    caption:
+      en: "A quiet stalk of lucky bamboo and its evening shadow, keeping a friendship close."
+      zh: "玻璃瓶里蜿蜒生长的富贵竹，在暖灯下把一份珍贵的友谊投映在墙上。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2025-06"
+    coords: [60.17, 24.94]
+
+  - id: "2025-05-helsinki-blood-donation"
+    image: "/images/gallery/2025-05-helsinki-blood-donation.jpg"
+    alt:
+      en: "Peace sign with a Finnish blood donation bandage reading Ihanan Helppoa"
+      zh: "献血后系着芬兰语 Ihanan Helppoa 绷带比出剪刀手"
+    caption:
+      en: "Ihanan helppoa: a small, cheerful gesture on a May afternoon."
+      zh: "绷带上写着芬兰语的“轻松又美好”，五月午后一件微小而开心的小事。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2025-05"
+    coords: [60.17, 24.94]
+
+  - id: "2025-04-austria-spring"
+    image: "/images/gallery/2025-04-austria-spring.jpg"
+    alt:
+      en: "Lush pink cherry blossoms reaching into a vivid blue April sky in Austria"
+      zh: "奥地利四月蔚蓝天空下繁盛绽放的粉色重瓣樱花"
+    caption:
+      en: "April clouds of pink blossoms unfolding against an Alpine blue sky."
+      zh: "四月的奥地利，满树粉樱在通透的蓝天下开成一片轻盈花云。"
+    location:
+      en: "Upper Austria"
+      zh: "奥地利"
+    date: "2025-04"
+    coords: [47.56, 13.66]
+
+  - id: "2025-04-paris-seine-spring"
+    image: "/images/gallery/2025-04-paris-seine-spring.jpg"
+    alt:
+      en: "Afternoon sunlight sparkling across the green waters of the Seine through fresh leaves"
+      zh: "新绿枝叶间波光如星辰闪烁的春日塞纳河"
+    caption:
+      en: "Spring light dancing like spilled silver across the Seine."
+      zh: "新叶低垂，春光在塞纳河的碧波上碎成满眼跳跃的银光。"
+    location:
+      en: "Paris, France"
+      zh: "法国 · 巴黎"
+    date: "2025-04"
+    coords: [48.86, 2.35]
+
+  - id: "2025-03-suomenlinna-ferry"
+    image: "/images/gallery/2025-03-suomenlinna-ferry.jpg"
+    alt:
+      en: "Portrait inside the winter ferry looking out over the bright icy sea toward Suomenlinna"
+      zh: "冬日开往芬兰堡的渡轮窗畔与窗外银白冰海"
+    caption:
+      en: "Crossing the frozen sea on the morning ferry to Suomenlinna."
+      zh: "搭乘冬日渡轮驶向芬兰堡，窗外是白得发亮的冰封海面。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2025-03"
+    coords: [60.17, 24.94]
+
+  - id: "2025-02-shanghai-bund"
+    image: "/images/gallery/2025-02-shanghai-bund.jpg"
+    alt:
+      en: "Winter afternoon view of the Lujiazui skyline across the Huangpu River with a soaring seagull"
+      zh: "冬日晴空下黄浦江畔的陆家嘴天际线与掠过的海鸥"
+    caption:
+      en: "Crisp winter sky, sunlit skyline, and a single gull drifting over the Huangpu."
+      zh: "冬日晴空下的黄浦江面，一只海鸥恰好掠过被夕阳照亮的天际线。"
+    location:
+      en: "Shanghai, China"
+      zh: "中国 · 上海"
+    date: "2025-02"
+    coords: [31.23, 121.47]
+
+  - id: "2024-11-helsinki-snowman"
+    image: "/images/gallery/2024-11-helsinki-snowman.jpg"
+    alt:
+      en: "Two dressed-up snowmen in a snowy courtyard, one in a red coat and one wearing sunglasses"
+      zh: "雪地里穿着红大衣和戴着墨镜的两个俏皮雪人"
+    caption:
+      en: "November snow days call for a red coat and a pair of sunglasses."
+      zh: "十一月的初雪落满庭院，给雪人穿上红大衣、戴上墨镜才算正式入冬。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2024-11"
+    coords: [60.17, 24.94]
+
+  - id: "2024-10-nordkapp-norway"
+    image: "/images/gallery/2024-10-nordkapp-norway.jpg"
+    alt:
+      en: "Looking out over the windswept Arctic Ocean beside the Nordkapp globe monument"
+      zh: "挪威北角地球仪雕塑旁眺望风起云涌的北冰洋"
+    caption:
+      en: "At the northern rim of Europe, where slate clouds meet the restless Arctic Sea."
+      zh: "站在欧洲大陆极北悬崖，铅灰云层下是风浪不息的北冰洋。"
+    location:
+      en: "Nordkapp, Norway"
+      zh: "挪威 · 北角"
+    date: "2024-10"
+    coords: [71.17, 25.78]
+
+  - id: "2024-10-rome-colosseum"
+    image: "/images/gallery/2024-10-rome-colosseum.jpg"
+    alt:
+      en: "Sunlit ancient brick arches of the Roman Colosseum against a clear blue sky"
+      zh: "晴空下阳光洒满古罗马斗兽场斑驳的砖石拱廊"
+    caption:
+      en: "Two millennia of stone warming quietly under an October Roman sky."
+      zh: "十月罗马的晴朗阳光，静静洒在两千年前的砖石拱廊之上。"
+    location:
+      en: "Rome, Italy"
+      zh: "意大利 · 罗马"
+    date: "2024-10"
+    coords: [41.90, 12.50]
+
+  - id: "2024-08-helsinki-aurora"
+    image: "/images/gallery/2024-08-helsinki-aurora.jpg"
+    alt:
+      en: "Green and violet aurora curtains shimmering above apartment rooftops at midnight"
+      zh: "午夜推窗偶遇在楼顶上空舞动的绿紫色极光"
+    caption:
+      en: "A midnight glance out the window, rewarded with emerald and violet light."
+      zh: "八月午夜偶一推窗，整片绿紫相间的极光正悄然划过屋檐。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2024-08"
+    coords: [60.17, 24.94]
+
+  - id: "2024-06-nuuksio-forest"
+    image: "/images/gallery/2024-06-nuuksio-forest.jpg"
+    alt:
+      en: "Calm summer lake in Nuuksio National Park framed by birches and quiet wooden boats"
+      zh: "努克西奥国家公园白桦、小舟与镜面般的夏日湖水"
+    caption:
+      en: "Still water, white birches, and boats waiting for a slow summer afternoon."
+      zh: "白桦与小舟静静守在岸边，努克西奥的湖水把夏日云影悉数收进镜中。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2024-06"
+    coords: [60.17, 24.94]
+
+  - id: "2023-12-helsinki-snow-path"
+    image: "/images/gallery/2023-12-helsinki-snow-path.jpg"
+    alt:
+      en: "A quiet snow-blanketed farm track stretching straight toward a distant red barn and forest"
+      zh: "笔直延伸向远方小红屋与林际线的冬日雪路"
+    caption:
+      en: "A snow-softened track stretching all the way to the silent edge of winter."
+      zh: "一道被白雪温柔覆盖的小路，笔直通向静谧无声的冬日尽头。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2023-12"
+    coords: [60.17, 24.94]
+
+  - id: "2023-10-helsinki-autumn"
+    image: "/images/gallery/2023-10-helsinki-autumn.jpg"
+    alt:
+      en: "Golden maple leaves blanketing the ground beside dark red Nordic wooden buildings"
+      zh: "北欧红木小屋旁铺满整片金黄枫叶的十月街角"
+    caption:
+      en: "October announced itself in bright maple gold beside the timber barns."
+      zh: "十月的阳光与满地金黄枫叶，替北欧的秋天写下了最明亮的开场白。"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    date: "2023-10"
+    coords: [60.17, 24.94]

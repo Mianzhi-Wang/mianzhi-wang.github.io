@@ -1,0 +1,104 @@
+---
+import Icon from '@components/Icon.astro';
+import { localePath, tText, UI_STRINGS, withBase, type Locale } from '@utils/i18n';
+import { getSiteConfig } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const site = getSiteConfig();
+const ui = UI_STRINGS[locale];
+
+const externalProfiles = [
+  { key: 'googleScholar', url: site.links.googleScholar, label: ui.links.scholar, icon: 'scholar' as const },
+  { key: 'orcid', url: site.links.orcid, label: ui.links.orcid, icon: 'orcid' as const },
+  { key: 'github', url: site.links.github, label: ui.links.github, icon: 'github' as const },
+  { key: 'researchGate', url: site.links.researchGate, label: ui.links.researchGate, icon: 'researchgate' as const },
+  { key: 'bluesky', url: site.links.bluesky, label: ui.links.bluesky, icon: 'bluesky' as const },
+  { key: 'linkedin', url: site.links.linkedin, label: ui.links.linkedin, icon: 'linkedin' as const },
+  { key: 'universityProfile', url: site.links.universityProfile, label: ui.links.university, icon: 'globe' as const },
+].filter((item) => Boolean(item.url));
+---
+
+<section class="pb-8 sm:pb-10 border-b editorial-rule">
+  <div class="flex flex-col sm:flex-row sm:items-start gap-6 sm:gap-8">
+    <img
+      src={withBase(site.profile.avatar)}
+      alt={tText(site.profile.avatarAlt, locale)}
+      width="112"
+      height="112"
+      class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover object-[50%_32%] border border-[var(--border)] shadow-sm shrink-0 bg-[var(--bg-subtle)]"
+    />
+
+    <div class="flex-1 min-w-0">
+      <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <h1 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--text)]">
+          {tText(site.profile.name, locale)}
+        </h1>
+        {locale === 'en' && site.profile.name.zh !== site.profile.name.en && (
+          <span class="text-base text-[var(--text-faint)] font-normal">
+            {site.profile.name.zh}
+          </span>
+        )}
+      </div>
+
+      {locale === 'en' && site.profile.pronunciation && (
+        <p class="mt-0.5 font-code text-xs text-[var(--text-faint)]">
+          Pronounced: {site.profile.pronunciation}
+        </p>
+      )}
+
+      <p class="mt-1.5 text-sm sm:text-base text-[var(--text-muted)]">
+        {tText(site.profile.role, locale)} · {tText(site.profile.department, locale)}, {tText(site.profile.institution, locale)}
+      </p>
+
+      <p class="mt-3 text-base sm:text-[1.05rem] leading-relaxed text-[var(--text)] max-w-2xl">
+        {tText(site.profile.tagline, locale)}
+      </p>
+
+      <!-- Mobile-first Quick Card Actions -->
+      <div class="mt-5 flex flex-wrap items-center gap-2.5">
+        <button
+          type="button"
+          class="btn-primary cursor-pointer"
+          data-copy-text={site.contact.email}
+          data-copy-feedback={ui.actions.emailCopied}
+        >
+          <Icon name="mail" class="w-4 h-4" />
+          <span>{ui.actions.copyEmail}</span>
+        </button>
+
+        <a href={withBase('/contact.vcf')} download class="btn-secondary">
+          <Icon name="contact" class="w-4 h-4" />
+          <span>{ui.actions.saveContact}</span>
+        </a>
+
+        {site.features.showCard && (
+          <a href={localePath('card', locale)} class="btn-secondary">
+            <Icon name="qr" class="w-4 h-4" />
+            <span>{ui.actions.showQr}</span>
+          </a>
+        )}
+      </div>
+
+      <!-- External Academic Profile Links -->
+      {externalProfiles.length > 0 && (
+        <div class="mt-4 flex flex-wrap items-center gap-x-3.5 gap-y-2 text-[13px] text-[var(--text-muted)]">
+          {externalProfiles.map((profile) => (
+            <a
+              href={profile.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 whitespace-nowrap hover:text-[var(--accent)] transition-colors"
+            >
+              <Icon name={profile.icon} class="w-3.5 h-3.5 shrink-0" />
+              <span>{profile.label}</span>
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </div>
+</section>

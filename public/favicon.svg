@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1C2A27"/>
+  <!-- Minimalist pine needle / leaf sprig accent -->
+  <path d="M25 18C28 13 33 11 39 11C37 16 33 19 27 20" stroke="#7FB095" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 20L35 14" stroke="#7FB095" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Editorial MW monogram -->
+  <text x="32" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="600" letter-spacing="0.5" fill="#FAF9F6">MW</text>
+</svg>

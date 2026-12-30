@@ -1,0 +1,75 @@
+---
+import GalleryGrid from '@components/GalleryGrid.astro';
+import Icon from '@components/Icon.astro';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { tText, UI_STRINGS, type Locale } from '@utils/i18n';
+import { getGalleryData, getHobbiesData } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = UI_STRINGS[locale];
+const hobbies = getHobbiesData();
+const gallery = getGalleryData();
+---
+
+<BaseLayout locale={locale} route="beyond" pageTitle={ui.nav.beyond}>
+  <header class="pb-6 border-b editorial-rule">
+    <h1 class="font-editorial text-3xl sm:text-4xl font-semibold text-[var(--text)]">
+      {ui.sections.beyondTitle}
+    </h1>
+    <p class="mt-2.5 text-sm sm:text-base text-[var(--text-muted)] max-w-2xl leading-relaxed">
+      {tText(hobbies.intro, locale)}
+    </p>
+  </header>
+
+  <!-- Hobbies & Interests Cards -->
+  {hobbies.items.length > 0 && (
+    <section class="py-8 border-b editorial-rule">
+      <h2 class="font-editorial text-2xl font-medium text-[var(--text)] mb-5">
+        {ui.sections.interestsHeading}
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {hobbies.items.map((hobby) => (
+          <article class="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-[var(--accent-soft)] text-[var(--accent)] flex items-center justify-center">
+                <Icon name={hobby.icon} class="w-4 h-4" />
+              </div>
+              <h3 class="mt-3.5 font-editorial text-lg font-medium text-[var(--text)]">
+                {tText(hobby.title, locale)}
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">
+                {tText(hobby.description, locale)}
+              </p>
+            </div>
+            {hobby.tags && hobby.tags[locale].length > 0 && (
+              <div class="flex flex-wrap gap-1.5">
+                {hobby.tags[locale].map((tag) => (
+                  <span class="pill-tag text-[11px]">{tag}</span>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- Lightweight Photography Gallery -->
+  {gallery.photos.length > 0 && (
+    <section class="pt-8">
+      <div class="mb-5">
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)]">
+          {ui.sections.galleryHeading}
+        </h2>
+        <p class="mt-1.5 text-sm text-[var(--text-muted)]">
+          {tText(gallery.intro, locale)}
+        </p>
+      </div>
+      <GalleryGrid gallery={gallery} locale={locale} />
+    </section>
+  )}
+</BaseLayout>

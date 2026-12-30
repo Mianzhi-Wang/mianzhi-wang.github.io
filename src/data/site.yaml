@@ -1,0 +1,113 @@
+# ==============================================================================
+# Site Configuration (Single Source of Truth)
+# ==============================================================================
+# Updating this file automatically updates:
+#   - All bilingual page headers, footers, SEO metadata, and `/card` digital card
+#   - `public/contact.vcf` (generated vCard 3.0 file)
+#   - `public/qr/site-qr.{svg,png}` and `exports/qr/*` (generated QR codes)
+#   - `astro.config.mjs` site URL and base path
+#
+# Privacy guideline:
+#   Only include public academic contact details here. Do NOT store private
+#   phone numbers, home addresses, or secrets.
+# ==============================================================================
+
+lastUpdated: "2026-12-30"
+
+deployment:
+  # Full production URL without trailing slash (lowercase canonical GitHub Pages user site).
+  siteUrl: "https://mianzhi-wang.github.io"
+  basePath: "/"
+  qrTargetPath: "/"
+
+profile:
+  name:
+    en: "Mianzhi Wang"
+    zh: "王冕之"
+  pronunciation: "myen-jee wahng (/mjɛn-dʒiː wɑːŋ/)"
+  shortName: "Mianzhi Wang"
+  role:
+    en: "Doctoral Researcher"
+    zh: "博士研究生"
+  department:
+    en: "Department of Forest Sciences"
+    zh: "森林科学系"
+  institution:
+    en: "University of Helsinki"
+    zh: "赫尔辛基大学"
+  location:
+    en: "Helsinki, Finland"
+    zh: "芬兰 · 赫尔辛基"
+  tagline:
+    en: "Exploring forest ecophysiology, from tree hydraulics and nighttime sap flow to stem water dynamics, and building open-source Python and R tools to measure them better."
+    zh: "探索森林生态生理学，聚焦树木水力学、夜间液流与树干水分动态，并开发开源 Python 与 R 工具以提升观测与解析精度。"
+  bio:
+    en:
+      - "I am a doctoral researcher in the Ecosystem Processes Group at the Department of Forest Sciences (Faculty of Agriculture and Forestry) and the Doctoral Programme in Multidisciplinary Research in Renewable Natural Resources (RENEW), University of Helsinki, working with Prof. Teemu Hölttä on tree ecophysiology."
+      - "My PhD research develops process-based methods to partition nighttime sap flux into transpiration and stem water refilling, linking these fluxes to stem radial growth and improving Granier thermal dissipation probe (TDP) baselining through the companion open-source packages DenFlux (Python) and denfluxR (R)."
+    zh:
+      - "我目前在赫尔辛基大学农林学院森林科学系生态系统过程课题组（Ecosystem Processes Group）及可再生自然资源多学科研究博士项目（RENEW）攻读博士学位，师从 Teemu Hölttä 教授，从事树木生态生理学研究。"
+      - "我的博士工作围绕“夜间树干液流拆分”这一核心方法展开：将夜间液流拆分为夜间蒸腾与树干水分补给，探索其对树干径向生长与生理活动的意义，并通过配套开源工具包 DenFlux（Python）与 denfluxR（R）动态重构热扩散探针（TDP）的零流量基线。"
+  plainWordsNote:
+    label:
+      en: "In plain words: what do I actually do?"
+      zh: "说人话版：我每天到底在研究什么？"
+    text:
+      en: "I put tiny sensors on forest trees to eavesdrop on how they quietly drink water and grow while the rest of the forest is asleep."
+      zh: "简单来说，就是给树戴上微型传感器，趁夜深人静“偷听”它们是怎么悄悄喝水、慢慢长粗的。"
+  researchInterests:
+    en:
+      - "Tree Hydraulics & Physiology"
+      - "Sap Flow & Nighttime Transpiration"
+      - "Stem Water & Radial Growth Dynamics"
+      - "Forest Ecohydrology"
+      - "Open-Source Ecophysiology Tools"
+    zh:
+      - "树木水力学与生理"
+      - "树干液流与夜间蒸腾"
+      - "树干水分与径向生长动态"
+      - "森林生态水文学"
+      - "开源生态生理工具"
+  # Local path under `public/`.
+  avatar: "/images/avatar.jpg"
+  avatarAlt:
+    en: "Portrait of Mianzhi Wang"
+    zh: "王冕之头像"
+
+contact:
+  email: "mianzhi.wang@helsinki.fi"
+  office:
+    en: "Room 441, Latokartanonkaari 7 (P.O. Box 27), Helsinki, Finland"
+    zh: "芬兰赫尔辛基 Viikki 校区 Latokartanonkaari 7 (P.O. Box 27) 441 室"
+  vcard:
+    firstName: "Mianzhi"
+    lastName: "Wang"
+    organization: "University of Helsinki"
+    title: "Doctoral Researcher"
+    note: "Department of Forest Sciences | Academic homepage & publications"
+
+# Leave any unused link as "" to automatically hide its icon across the site.
+links:
+  googleScholar: "https://scholar.google.com/citations?user=-PlvtxQAAAAJ"
+  orcid: "https://orcid.org/0000-0003-4839-0493"
+  github: "https://github.com/Mianzhi-Wang"
+  researchGate: "https://www.researchgate.net/profile/Mianzhi-Wang-4"
+  bluesky: "https://bsky.app/profile/mianzhiwang.bsky.social"
+  linkedin: "https://www.linkedin.com/in/mianzhi-wang-477425316"
+  universityProfile: "https://researchportal.helsinki.fi/en/persons/mianzhi-wang/"
+  xTwitter: ""
+
+features:
+  showResearch: true
+  showTalks: true
+  showCv: true
+  showBeyond: true
+  showCard: true
+
+seo:
+  titleTemplate:
+    en: "{page} · Mianzhi Wang"
+    zh: "{page} · 王冕之"
+  description:
+    en: "Academic homepage of Mianzhi Wang, Doctoral Researcher in Tree Hydraulics and Forest Ecohydrology at the University of Helsinki."
+    zh: "王冕之的个人学术主页，赫尔辛基大学森林科学系博士研究生，研究方向为树木水力学与森林生态水文学。"

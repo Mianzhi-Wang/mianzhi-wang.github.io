@@ -1,0 +1,35 @@
+title: "Genetic diversity analysis of Sapindus in China and extraction of a core germplasm collection using EST-SSR markers"
+authors:
+  - "Jiming Liu"
+  - "Shilun Gao"
+  - "Yuanyuan Xu"
+  - "Mianzhi Wang"
+  - "et al."
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Frontiers in Plant Science, Vol. 13, 857993"
+  zh: "Frontiers in Plant Science（第 13 卷，857993）"
+year: 2022
+month: 4
+type: "journal"
+selected: false
+summary:
+  en: "Evaluates genetic diversity across Chinese Sapindus accessions using EST-SSR molecular markers and constructs a representative core germplasm collection for conservation and breeding."
+  zh: "利用 EST-SSR 分子标记评估中国无患子属种质资源遗传多样性，并构建具有代表性的核心种质库。"
+tags:
+  - "Sapindus"
+  - "EST-SSR"
+  - "Germplasm"
+links:
+  doi: "https://doi.org/10.3389/fpls.2022.857993"
+bibtex: |
+  @article{liu2022genetic,
+    title = {Genetic diversity analysis of Sapindus in China and extraction of a core germplasm collection using EST-SSR markers},
+    author = {Liu, Jiming and Gao, Shilun and Xu, Yuanyuan and Wang, Mianzhi and others},
+    journal = {Frontiers in Plant Science},
+    volume = {13},
+    pages = {857993},
+    year = {2022},
+    doi = {10.3389/fpls.2022.857993}
+  }
+draft: false

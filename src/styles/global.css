@@ -1,0 +1,171 @@
+/* ============================================================================
+ * Global Editorial Academic Stylesheet
+ * - All fonts are self-hosted via @fontsource (zero external CDN requests).
+ * - Light & dark themes are controlled via `data-theme="dark"` on <html>.
+ * ============================================================================ */
+@import "tailwindcss";
+@import "@fontsource/newsreader/400.css";
+@import "@fontsource/newsreader/500.css";
+@import "@fontsource/newsreader/600.css";
+@import "@fontsource/newsreader/400-italic.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+:root {
+  --bg: #faf9f6;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f2f0eb;
+  --text: #1c1917;
+  --text-muted: #57534e;
+  --text-faint: #78716c;
+  --border: #e5e2dc;
+  --border-strong: #d6d2c9;
+  --accent: #1e3a8a;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eef2ff;
+  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-md: 0 10px 30px -12px rgba(28, 25, 23, 0.12);
+
+  --font-serif: "Newsreader", Georgia, "Songti SC", "Noto Serif CJK SC", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #121316;
+  --bg-elevated: #181a1f;
+  --bg-subtle: #1f2229;
+  --text: #eaecef;
+  --text-muted: #a6adb9;
+  --text-faint: #7c8492;
+  --border: #272b33;
+  --border-strong: #373c47;
+  --accent: #7aa2f7;
+  --accent-hover: #9bb9fa;
+  --accent-soft: rgba(122, 162, 247, 0.12);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 16px 36px -14px rgba(0, 0, 0, 0.45);
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  line-height: 1.65;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+.surface-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.editorial-rule {
+  border-color: var(--border);
+}
+
+.header-glass {
+  background-color: color-mix(in srgb, var(--bg) 88%, transparent);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.52rem 1rem;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+[data-theme="dark"] .btn-primary {
+  color: #0e1014;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  background-color: var(--bg-elevated);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.95rem;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-subtle);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pill-tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  font-size: 0.78rem;
+  line-height: 1.2;
+  padding: 0.28rem 0.68rem;
+}
+
+/* Native <dialog> lightbox styling */
+dialog.lightbox-dialog::backdrop {
+  background: rgba(15, 16, 20, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+/* Clean print layout (especially helpful on /cv/) */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  html {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .surface-card {
+    box-shadow: none !important;
+    border-color: #d4d4d4 !important;
+  }
+}

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wang;Mianzhi;;;
+FN:Mianzhi Wang
+ORG:University of Helsinki
+TITLE:Doctoral Researcher
+EMAIL;TYPE=INTERNET,WORK:mianzhi.wang@helsinki.fi
+URL:https://mianzhi-wang.github.io/
+NOTE:Department of Forest Sciences | Academic homepage & publications
+END:VCARD

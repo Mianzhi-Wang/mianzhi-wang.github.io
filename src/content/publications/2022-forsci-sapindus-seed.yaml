@@ -1,0 +1,35 @@
+title: "Environmental factors influence the seed phenotypic variation of Sapindus mukorossi Gaertn. and Sapindus delavayi (Franch.) Radlk. in China"
+authors:
+  - "Mianzhi Wang"
+  - "Jiming Liu"
+  - "Yulin Zheng"
+  - "et al."
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Forest Science"
+  zh: "Forest Science"
+year: 2022
+month: 8
+type: "journal"
+selected: false
+status:
+  en: "First Author"
+  zh: "第一作者"
+summary:
+  en: "Analyzes geographic and climatic drivers shaping seed phenotypic variation across natural populations of Sapindus mukorossi and Sapindus delavayi in China."
+  zh: "系统分析了地理与气候环境因子对中国无患子与川滇无患子天然群体种子表型变异的驱动作用。"
+tags:
+  - "Sapindus"
+  - "Phenotypic Variation"
+  - "Forest Science"
+links:
+  doi: "https://doi.org/10.1093/forsci/fxac025"
+bibtex: |
+  @article{wang2022environmental,
+    title = {Environmental factors influence the seed phenotypic variation of Sapindus mukorossi Gaertn. and Sapindus delavayi (Franch.) Radlk. in China},
+    author = {Wang, Mianzhi and Liu, Jiming and Zheng, Yulin and others},
+    journal = {Forest Science},
+    year = {2022},
+    doi = {10.1093/forsci/fxac025}
+  }
+draft: false

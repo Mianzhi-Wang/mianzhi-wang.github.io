@@ -1,0 +1,266 @@
+---
+import Icon from '@components/Icon.astro';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { formatDate, tText, UI_STRINGS, withBase, type Locale } from '@utils/i18n';
+import { getCvData, getPublishedPublications, getSiteConfig } from '@utils/site';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = UI_STRINGS[locale];
+const cv = getCvData();
+const site = getSiteConfig();
+const allOutputs = await getPublishedPublications();
+const papers = allOutputs.filter((entry) => entry.data.type !== 'project');
+const software = allOutputs.filter((entry) => entry.data.type === 'project');
+---
+
+<BaseLayout locale={locale} route="cv" pageTitle={ui.nav.cv}>
+  <header class="pb-6 border-b editorial-rule flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+    <div>
+      <h1 class="font-editorial text-3xl sm:text-4xl font-semibold text-[var(--text)]">
+        {ui.sections.cvTitle}
+      </h1>
+      <p class="mt-1.5 text-sm text-[var(--text-muted)]">
+        {tText(site.profile.name, locale)} · {tText(site.profile.institution, locale)} · {ui.sections.lastUpdated}{' '}
+        <span class="font-code">{formatDate(cv.lastUpdated, locale)}</span>
+      </p>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2 no-print">
+      <a href={withBase(cv.pdfPath)} target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <Icon name="download" class="w-4 h-4" />
+        <span>{ui.actions.downloadCv}</span>
+      </a>
+      <button type="button" onclick="window.print()" class="btn-secondary cursor-pointer">
+        <Icon name="print" class="w-4 h-4" />
+        <span>{ui.actions.printCv}</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mt-8 space-y-10">
+    <!-- Education -->
+    <section>
+      <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+        {ui.sections.education}
+      </h2>
+      <div class="mt-4 space-y-5">
+        {cv.education.map((item) => (
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+            <div class="sm:col-span-3 font-code text-xs text-[var(--text-faint)] pt-0.5">
+              {tText(item.period, locale)}
+            </div>
+            <div class="sm:col-span-9">
+              <h3 class="text-base font-medium text-[var(--text)]">{tText(item.title, locale)}</h3>
+              <p class="text-sm text-[var(--text-muted)]">
+                {tText(item.organization, locale)}
+                {item.location && ` · ${tText(item.location, locale)}`}
+              </p>
+              {item.details && item.details[locale].length > 0 && (
+                <ul class="mt-1.5 list-disc pl-4 space-y-1 text-sm text-[var(--text-muted)]">
+                  {item.details[locale].map((line) => (
+                    <li>{line}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Experience -->
+    {cv.experience.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.experience}
+        </h2>
+        <div class="mt-4 space-y-5">
+          {cv.experience.map((item) => (
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4">
+              <div class="sm:col-span-3 font-code text-xs text-[var(--text-faint)] pt-0.5">
+                {tText(item.period, locale)}
+              </div>
+              <div class="sm:col-span-9">
+                <h3 class="text-base font-medium text-[var(--text)]">{tText(item.title, locale)}</h3>
+                <p class="text-sm text-[var(--text-muted)]">
+                  {tText(item.organization, locale)}
+                  {item.location && ` · ${tText(item.location, locale)}`}
+                </p>
+                {item.details && item.details[locale].length > 0 && (
+                  <ul class="mt-1.5 list-disc pl-4 space-y-1 text-sm text-[var(--text-muted)]">
+                    {item.details[locale].map((line) => (
+                      <li>{line}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Peer-Reviewed Publications (synced from src/content/publications) -->
+    {papers.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.publications}
+        </h2>
+        <ol class="mt-4 space-y-3 list-decimal pl-5 text-sm text-[var(--text-muted)]">
+          {papers.map((entry) => {
+            const pub = entry.data;
+            return (
+              <li class="pl-1 leading-relaxed">
+                <span class="text-[var(--text)]">
+                  {pub.authors.map((author, idx) => (
+                    <Fragment>{idx > 0 ? ', ' : ''}{author === pub.highlightAuthor ? <strong class="font-semibold text-[var(--text)]">{author}</strong> : author}</Fragment>
+                  ))}
+                </span>
+                {' '}({pub.year}). {pub.title}.{' '}
+                <em class="text-[var(--text)]">{tText(pub.venue, locale)}</em>.
+                {pub.links.doi && (
+                  <>
+                    {' '}
+                    <a
+                      href={pub.links.doi}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-code text-xs text-[var(--accent)] hover:underline break-all"
+                    >
+                      DOI
+                    </a>
+                  </>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    )}
+
+    <!-- Open-Source Software (synced from src/content/publications) -->
+    {software.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.software}
+        </h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          {software.map((entry) => {
+            const proj = entry.data;
+            return (
+              <li class="leading-relaxed">
+                <span class="font-medium text-[var(--text)]">{proj.title}</span>
+                <p class="mt-0.5 text-[var(--text-muted)]">{tText(proj.summary, locale)}</p>
+                <div class="mt-1 flex flex-wrap gap-3 text-xs font-medium">
+                  {proj.links.code && (
+                    <a href={proj.links.code} target="_blank" rel="noopener noreferrer" class="text-[var(--accent)] hover:underline">
+                      GitHub
+                    </a>
+                  )}
+                  {proj.links.project && (
+                    <a href={proj.links.project} target="_blank" rel="noopener noreferrer" class="text-[var(--accent)] hover:underline">
+                      PyPI
+                    </a>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+
+    <!-- Honors & Grants -->
+    {cv.awards.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.awards}
+        </h2>
+        <ul class="mt-4 space-y-2.5">
+          {cv.awards.map((award) => (
+            <li class="grid grid-cols-1 sm:grid-cols-12 gap-0.5 sm:gap-4 text-sm">
+              <span class="sm:col-span-3 font-code text-xs text-[var(--text-faint)] pt-0.5">
+                {award.year}
+              </span>
+              <div class="sm:col-span-9">
+                <span class="font-medium text-[var(--text)]">{tText(award.title, locale)}</span>
+                <span class="text-[var(--text-muted)]"> · {tText(award.issuer, locale)}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <!-- Academic Service -->
+    {cv.service.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.service}
+        </h2>
+        <ul class="mt-4 space-y-2.5">
+          {cv.service.map((srv) => (
+            <li class="grid grid-cols-1 sm:grid-cols-12 gap-0.5 sm:gap-4 text-sm">
+              <span class="sm:col-span-3 font-code text-xs text-[var(--text-faint)] pt-0.5">
+                {tText(srv.period, locale)}
+              </span>
+              <div class="sm:col-span-9">
+                <span class="font-medium text-[var(--text)]">{tText(srv.role, locale)}</span>
+                <span class="text-[var(--text-muted)]"> · {tText(srv.venue, locale)}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <!-- Patents -->
+    {cv.patents && cv.patents.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.patents}
+        </h2>
+        <ul class="mt-4 space-y-3">
+          {cv.patents.map((pat) => (
+            <li class="grid grid-cols-1 sm:grid-cols-12 gap-0.5 sm:gap-4 text-sm">
+              <span class="sm:col-span-3 font-code text-xs text-[var(--text-faint)] pt-0.5">
+                {pat.year} · {pat.number}
+              </span>
+              <div class="sm:col-span-9">
+                <span class="font-medium text-[var(--text)]">{tText(pat.title, locale)}</span>
+                <p class="text-xs text-[var(--text-muted)] mt-0.5">{pat.authors}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <!-- Skills -->
+    {cv.skills.length > 0 && (
+      <section>
+        <h2 class="font-editorial text-2xl font-medium text-[var(--text)] pb-2 border-b editorial-rule">
+          {ui.sections.skills}
+        </h2>
+        <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          {cv.skills.map((group) => (
+            <div class="surface-card rounded-2xl p-4">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--text-faint)]">
+                {tText(group.category, locale)}
+              </h3>
+              <ul class="mt-2.5 space-y-1 text-sm text-[var(--text-muted)]">
+                {group.items[locale].map((skill) => (
+                  <li>{skill}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

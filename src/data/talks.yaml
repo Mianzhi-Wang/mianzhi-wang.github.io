@@ -1,0 +1,188 @@
+# ==============================================================================
+# Talks, Posters, Seminars, Academic News & Awards
+# ==============================================================================
+# Items are automatically sorted newest-first by `date` (YYYY-MM or YYYY-MM-DD).
+# Set `featured: true` to highlight the top entries on the homepage.
+# Optional `image` displays a clickable thumbnail on `/talks/` (kept hidden on homepage).
+# ==============================================================================
+
+items:
+  - id: "agu-2026-oral"
+    date: "2026-12"
+    kind: "talk"
+    title:
+      en: "AGU26 Oral: Tree water-use applications of nighttime sap flow partitioning"
+      zh: "AGU26 口头报告：夜间液流拆分方法在树木水分利用研究中的应用"
+    event:
+      en: "AGU26 (American Geophysical Union Fall Meeting)"
+      zh: "美国地球物理联合会 2026 年秋季会议（AGU26）"
+    location:
+      en: "San Francisco, CA, USA"
+      zh: "美国 · 旧金山"
+    summary:
+      en: "Talk title: Partitioning nighttime sap flow into transpiration and stem water refilling: Applications in tree water-use research."
+      zh: "报告题目：Partitioning nighttime sap flow into transpiration and stem water refilling: Applications in tree water-use research。"
+    image: "/images/talks/agu-2026.jpg"
+    imageAlt:
+      en: "Presenting at the AGU Annual Meeting podium"
+      zh: "在 AGU 年会讲台作口头报告"
+    featured: true
+
+  - id: "iwsf-2026-south-africa"
+    date: "2026-11"
+    kind: "talk"
+    title:
+      en: "XIII IWSF 2026 Extended Oral: TDP baselining and launching DenFlux"
+      zh: "第十三届国际树干液流研讨会（XIII IWSF）长口头报告：TDP 基线校正与 DenFlux 工具发布"
+    event:
+      en: "XIII International Workshop on Sap Flow (XIII IWSF 2026)"
+      zh: "第十三届国际树干液流研讨会（XIII IWSF 2026）"
+    location:
+      en: "Robertson, Western Cape, South Africa"
+      zh: "南非 · 西开普省 Robertson"
+    summary:
+      en: "Talk title: Partitioning nighttime sap flux into transpiration and stem rehydration: implications for TDP baselining (introducing the DenFlux open-source framework)."
+      zh: "报告题目：Partitioning nighttime sap flux into transpiration and stem rehydration: implications for TDP baselining（系统介绍了开源工具包 DenFlux）。"
+    links:
+      details: "https://github.com/Mianzhi-Wang/DenFlux"
+    image: "/images/talks/iwsf-2026.jpg"
+    imageAlt:
+      en: "Explaining TDP baseline equations at XIII IWSF 2026 in South Africa"
+      zh: "在南非第十三届国际树干液流研讨会讲解基线校正方法"
+    featured: true
+
+  - id: "oulanka-seminar-2026"
+    date: "2026-08"
+    kind: "talk"
+    title:
+      en: "Invited Group Seminar: Cross-site perspectives on nighttime sap flux baselining"
+      zh: "奥卢大学受邀课题组研讨会：夜间液流基线校正与跨站点解析交流"
+    event:
+      en: "Oulanka Research Station, University of Oulu"
+      zh: "奥卢大学 Oulanka 研究站课题组研讨会"
+    location:
+      en: "Oulanka, Finland"
+      zh: "芬兰 · Oulanka"
+    summary:
+      en: "Seminar title: Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation."
+      zh: "报告题目：Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation。"
+    image: "/images/talks/oulanka-2026.jpg"
+    imageAlt:
+      en: "Field visit in the pine forest at Oulanka Research Station"
+      zh: "在奥卢大学 Oulanka 研究站林地样地交流"
+    featured: false
+
+  - id: "spps-2026-poster"
+    date: "2026-08"
+    kind: "poster"
+    title:
+      en: "31st SPPS Poster: Baselining bias and nighttime sap flux interpretation"
+      zh: "第 31 届 SPPS 会议海报：夜间液流基线偏差与数据解析"
+    event:
+      en: "31st Scandinavian Plant Physiology Society (SPPS) Conference"
+      zh: "第 31 届斯堪的纳维亚植物生理学会会议（31st SPPS）"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    summary:
+      en: "Poster title: Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation."
+      zh: "海报题目：Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation。"
+    featured: false
+
+  - id: "nordic-dendrometer-2025-award"
+    date: "2025-10"
+    kind: "award"
+    title:
+      en: "Most Innovative Presentation Award, Nordic Dendrometer Meeting 2025"
+      zh: "荣获北欧树干径向生长监测会议「最具创新报告奖」"
+    event:
+      en: "Nordic Dendrometer Meeting (Oral: Linking nighttime transpiration, refilling, and stem activity)"
+      zh: "北欧树干径向生长监测会议（口头报告：夜间蒸腾、补水与树干径向活动的生理关联）"
+    location:
+      en: "NMBU, Ås, Norway"
+      zh: "挪威 · 奥斯（NMBU）"
+    summary:
+      en: "Awarded Most Innovative Presentation on dendrometer usage (with a set of dendrometer sensors). Talk title: Partitioning of nighttime transpiration and stem water refilling: linking nighttime transpiration, refilling, and stem activity."
+      zh: "凭借将径向生长仪用于夜间蒸腾、树干补水与树干活动关联的创新口头报告获奖，并获赠一整套树干径向生长监测传感器。"
+    links:
+      details: "https://creekdanielle.wixsite.com/nordicdendrometernet"
+    image: "/images/talks/nordic-dendrometer-2025.jpg"
+    imageAlt:
+      en: "Presenting at the Nordic Dendrometer Meeting in Ås, Norway"
+      zh: "在挪威北欧树干径向生长监测会议作口头报告"
+    featured: true
+
+  - id: "treebio-sab-2025-poster"
+    date: "2025-09"
+    kind: "poster"
+    title:
+      en: "TreeBio CoE SAB Digital Poster: Validating nighttime sap flux partitioning"
+      zh: "TreeBio CoE 科学顾问委员会电子海报：夜间液流拆分方法验证"
+    event:
+      en: "TreeBio CoE Scientific Advisory Board (SAB) Meeting 2025"
+      zh: "芬兰树木生物学卓越中心（TreeBio CoE）2025 年科学顾问委员会会议"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    summary:
+      en: "Poster title: Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation."
+      zh: "海报题目：Partitioning nighttime sap flux into transpiration and stem refilling: implications for baselining and flux interpretation。"
+    featured: false
+
+  - id: "accc-fasn-2025-org"
+    date: "2025-05"
+    kind: "news"
+    title:
+      en: "Organizing Committee Member, ACCC-FASN Science Conference 2025"
+      zh: "担任 ACCC-FASN 2025 科学大会组织委员会成员"
+    event:
+      en: "ACCC-FASN Science Conference 2025"
+      zh: "ACCC-FASN 2025 科学大会"
+    location:
+      en: "Finland"
+      zh: "芬兰"
+    links:
+      details: "https://www.acccflagship.fi/index.php/accc-fasn-science-conference-2025/"
+    featured: true
+
+  - id: "plants-changing-world-2024"
+    date: "2024-09"
+    kind: "talk"
+    title:
+      en: "Oral Presentation: Differentiating nighttime transpiration and refilling via VPD and dendrometers"
+      zh: "口头报告：利用饱和水汽压差（VPD）与径向生长仪区分夜间蒸腾与树干补水"
+    event:
+      en: "Plants in a Changing World 2024"
+      zh: "2024 年「变化世界中的植物」学术会议"
+    location:
+      en: "Helsinki, Finland"
+      zh: "芬兰 · 赫尔辛基"
+    summary:
+      en: "Talk title: Differentiation of nighttime transpiration and stem refilling using VPD and dendrometers."
+      zh: "报告题目：Differentiation of nighttime transpiration and stem refilling using VPD and dendrometers。"
+    image: "/images/talks/plants-2024.jpg"
+    imageAlt:
+      en: "Oral talk at Plants in a Changing World 2024 in Helsinki"
+      zh: "在 2024 年 Plants in a Changing World 会议作口头报告"
+    featured: false
+
+  - id: "gfo-2024-freising"
+    date: "2024-09"
+    kind: "poster"
+    title:
+      en: "GfÖ 2024 Poster: Initial measurement-based baselining strategy for nighttime sap flux"
+      zh: "GfÖ 2024 会议海报：基于实测的新型夜间液流基线校正策略"
+    event:
+      en: "GfÖ 2024 (53rd Annual Meeting of the Ecological Society of Germany, Austria and Switzerland)"
+      zh: "第 53 届德奥瑞生态学会年会（GfÖ 2024）"
+    location:
+      en: "TUM, Freising, Germany"
+      zh: "德国 · 慕尼黑工业大学 Freising 校区"
+    summary:
+      en: "First international conference presentation. Poster title: Measurement-based new baselining strategy and distinguishing between nighttime transpiration and refilling."
+      zh: "首次参加国际大型学术会议，展示了基于实测数据的夜间液流基线校正与拆分思路。"
+    image: "/images/talks/gfo-2024.jpg"
+    imageAlt:
+      en: "Poster presentation at GfÖ 2024 in Freising, Germany"
+      zh: "在德国 GfÖ 2024 年会海报前留影"
+    featured: false

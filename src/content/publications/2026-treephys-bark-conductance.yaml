@@ -1,0 +1,36 @@
+title: "Bark conductance of Scots pine stem decreases with increasing VPD and decreasing soil water content"
+authors:
+  - "Anna Lintunen"
+  - "Suyun Fu"
+  - "Mianzhi Wang"
+  - "Pasi Kolari"
+  - "Teemu Hölttä"
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Tree Physiology, 46(12), tpag167"
+  zh: "Tree Physiology（第 46 卷第 12 期，tpag167）"
+year: 2026
+month: 12
+type: "journal"
+selected: true
+summary:
+  en: "Examines how stem bark water vapor conductance in Scots pine responds to atmospheric vapor pressure deficit (VPD) and soil moisture decline, shedding light on non-stomatal stem water loss."
+  zh: "研究了欧洲赤松树干树皮导度对大气饱和水汽压差（VPD）升高与土壤含水量下降的响应机制，揭示了非气孔途径的树干水分散失规律。"
+tags:
+  - "Bark Conductance"
+  - "VPD"
+  - "Scots Pine"
+links:
+  doi: "https://doi.org/10.1093/treephys/tpag167"
+bibtex: |
+  @article{lintunen2026bark,
+    title = {Bark conductance of Scots pine stem decreases with increasing VPD and decreasing soil water content},
+    author = {Lintunen, Anna and Fu, Suyun and Wang, Mianzhi and Kolari, Pasi and H{\"o}ltt{\"a}, Teemu},
+    journal = {Tree Physiology},
+    volume = {46},
+    number = {12},
+    pages = {tpag167},
+    year = {2026},
+    doi = {10.1093/treephys/tpag167}
+  }
+draft: false

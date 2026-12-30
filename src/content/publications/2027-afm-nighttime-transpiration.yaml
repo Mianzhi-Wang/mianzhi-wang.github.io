@@ -1,0 +1,37 @@
+title: "Nighttime transpiration and refilling shape stem water dynamics in boreal Scots pine"
+authors:
+  - "Mianzhi Wang"
+  - "Matti Räsänen"
+  - "Teemu Hölttä"
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Agricultural and Forest Meteorology, Vol. 394, 111702"
+  zh: "Agricultural and Forest Meteorology（第 394 卷，111702）"
+year: 2027
+month: 1
+type: "journal"
+selected: true
+status:
+  en: "First Author"
+  zh: "第一作者"
+summary:
+  en: "Quantifies how nighttime transpiration and stem water refilling jointly govern nocturnal stem water dynamics and diameter changes in boreal Scots pine, bridging sap flow and dendrometer observations."
+  zh: "定量解析了夜间蒸腾与树干补水如何共同调控北方欧洲赤松夜间树干水分动态与径向变化，建立了树干液流与径向生长仪观测之间的生理机制联系。"
+tags:
+  - "Nighttime Transpiration"
+  - "Stem Refilling"
+  - "Scots Pine"
+  - "Dendrometers"
+links:
+  doi: "https://doi.org/10.1016/j.agrformet.2026.111702"
+bibtex: |
+  @article{wang2027nighttime,
+    title = {Nighttime transpiration and refilling shape stem water dynamics in boreal Scots pine},
+    author = {Wang, Mianzhi and R{\"a}s{\"a}nen, Matti and H{\"o}ltt{\"a}, Teemu},
+    journal = {Agricultural and Forest Meteorology},
+    volume = {394},
+    pages = {111702},
+    year = {2027},
+    doi = {10.1016/j.agrformet.2026.111702}
+  }
+draft: false

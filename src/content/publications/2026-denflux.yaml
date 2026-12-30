@@ -1,0 +1,27 @@
+title: "DenFlux (Python): Dynamic zero-flow baseline reconstruction for Granier TDP sap flow sensors"
+authors:
+  - "Mianzhi Wang"
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Open-Source Python Package (PyPI & GitHub · Companion to denfluxR)"
+  zh: "开源 Python 工具包（PyPI & GitHub · 与 denfluxR 配套）"
+year: 2026
+month: 11
+type: "project"
+selected: false
+status:
+  en: "Python · pip install denflux"
+  zh: "Python · pip install denflux"
+summary:
+  en: "DenFlux is an open-source Python framework designed to dynamically reconstruct the corrected zero-flow baseline for Granier thermal dissipation probes (TDP). Companion R implementation available as denfluxR."
+  zh: "DenFlux 是一个开源 Python 框架，用于动态重构 Granier 热扩散探针（TDP）的校正零流量基线（配套 R 语言实现见 denfluxR）。"
+tags:
+  - "Python"
+  - "Sap Flow"
+  - "TDP Baselining"
+  - "Open Science"
+links:
+  code: "https://github.com/Mianzhi-Wang/DenFlux"
+  project: "https://pypi.org/project/denflux/"
+bibtex: ""
+draft: false

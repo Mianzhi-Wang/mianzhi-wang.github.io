@@ -1,0 +1,36 @@
+title: "Partitioning nighttime sap flux into transpiration and stem refilling: Towards improved baselining and sap flux interpretation"
+authors:
+  - "Mianzhi Wang"
+  - "Matti T. Räsänen"
+  - "Teemu Hölttä"
+highlightAuthor: "Mianzhi Wang"
+venue:
+  en: "Journal of Hydrology, Vol. 676, 135675"
+  zh: "Journal of Hydrology（第 676 卷，135675）"
+year: 2026
+month: 8
+type: "journal"
+selected: true
+status:
+  en: "First Author"
+  zh: "第一作者"
+summary:
+  en: "Introduces a measurement-driven framework to partition nighttime sap flux into nocturnal transpiration and stem water refilling, addressing zero-flow baseline bias in thermal dissipation sap flow sensors."
+  zh: "提出了一种基于实测数据的夜间液流拆分框架，将夜间树干液流区分为夜间蒸腾与树干补水，有效改善热扩散式液流传感器的零流量基线漂移与数据解析偏差。"
+tags:
+  - "Sap Flux Partitioning"
+  - "TDP Baselining"
+  - "Tree Hydraulics"
+links:
+  doi: "https://doi.org/10.1016/j.jhydrol.2026.135675"
+bibtex: |
+  @article{wang2026partitioning,
+    title = {Partitioning nighttime sap flux into transpiration and stem refilling: Towards improved baselining and sap flux interpretation},
+    author = {Wang, Mianzhi and R{\"a}s{\"a}nen, Matti T. and H{\"o}ltt{\"a}, Teemu},
+    journal = {Journal of Hydrology},
+    volume = {676},
+    pages = {135675},
+    year = {2026},
+    doi = {10.1016/j.jhydrol.2026.135675}
+  }
+draft: false
